@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <title>Igreja Adventista do Sétimo Dia - Setor Planalto</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section with Navbar -->
+    <section id="hero" class="hero-section">
+        <!-- Background Image -->
+        <div class="hero-background">
+            <img src="images/hero-church.png" alt="Igreja Adventista do Sétimo Dia">
+        </div>
+        
+        <!-- Dark Overlay -->
+        <div class="hero-overlay"></div>
+        
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <!-- Logo -->
+                    <a href="/" class="logo">
+                        <img src="images/logo-iasd-planalto.png" alt="IASD Planalto Logo">
+                    </a>
+                    
+                    <!-- Desktop Menu -->
+                    <div class="nav-menu desktop-menu">
+                        <a href="#hero" class="nav-link">Home</a>
+                        <a href="#sobre" class="nav-link">Sobre Nós</a>
+                        <a href="#ministerios" class="nav-link">Ministérios</a>
+                        <a href="#galeria" class="nav-link">Galeria</a>
+                        <a href="#contato" class="nav-link">Contato</a>
+                    </div>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+                
+                <!-- Mobile Menu -->
+                <div class="mobile-menu" id="mobileMenu">
+                    <a href="#hero" class="nav-link">Home</a>
+                    <a href="#sobre" class="nav-link">Sobre Nós</a>
+                    <a href="#ministerios" class="nav-link">Ministérios</a>
+                    <a href="#galeria" class="nav-link">Galeria</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>
+                    <span class="hero-subtitle">IASD</span>
+                    <span class="hero-title">Setor Planalto</span>
+                    <span class="hero-location">Itumbiara - GO</span>
+                </h1>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section id="sobre" class="welcome-section">
+        <div class="container">
+            <div class="welcome-grid">
+                <!-- Left Column -->
+                <div class="welcome-text">
+                    <img src="images/logo-welcome-section.png" alt="Logo Igreja Adventista" class="welcome-logo">
+                    <h2 class="section-title-large">Sua Jornada de Fé Começa Aqui.</h2>
+                    <p class="welcome-description">
+                        Mais do que um lugar, somos uma <strong>família</strong> em Itumbiara - GO, unida pelo propósito de viver e compartilhar o amor transformador de Jesus Cristo. Encontre aqui adoração genuína, comunhão autêntica e o apoio para o seu crescimento espiritual.
+                    </p>
+                    <div class="welcome-buttons">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-arrow-right"></i>
+                            Conheça Nossa História
+                        </button>
+                    </div>
+                
+                <!-- Right Column -->
+                <div class="welcome-image">
+                    <img src="images/new-welcome-logo.png" alt="Logo de Boas-Vindas">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="container">
+            <!-- Section Title -->
+            <div class="section-header">
+                <h2 class="section-title">Nossa Missão</h2>
+                <div class="title-divider"></div>
+            </div>
+            
+            <!-- Mission Cards -->
+            <div class="mission-grid">
+                <!-- Card 1 -->
+                <div class="mission-card">
+                    <div class="card-icon">
+                        <i class="fas fa-bible"></i>
+                    </div>
+                    <h3 class="card-title">Estudo da Bíblia</h3>
+                    <p class="card-description">
+                        Aprofunde seu conhecimento das Escrituras através de estudos bíblicos semanais, grupos de discussão e seminários temáticos que enriquecem a fé.
+                    </p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="mission-card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="card-title">Comunhão</h3>
+                    <p class="card-description">
+                        Construa relacionamentos significativos com irmãos em Cristo em um ambiente acolhedor, familiar e verdadeiramente inclusivo.
+                    </p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="mission-card">
+                    <div class="card-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="card-title">Serviço</h3>
+                    <p class="card-description">
+                        Coloque sua fé em ação através de projetos sociais e comunitários que demonstram o amor de Cristo de forma prática.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bible Study CTA Section -->
+    <section class="bible-study-section">
+        <div class="container">
+            <div class="bible-study-grid">
+                <!-- Left Column - Image -->
+                <div class="bible-study-image">
+                    <img src="images/livros-estudo-biblico.png" alt="Livros de Estudo Bíblico">
+                </div>
+                
+                <!-- Right Column - Content -->
+                <div class="bible-study-content">
+                    <h2 class="bible-study-title">Deseja Estudar a Bíblia Sagrada?</h2>
+                    <div class="bible-study-divider"></div>
+                    <blockquote class="bible-quote">
+                        Santifica-os na verdade; a tua palavra é a verdade.
+                        <cite>— JOÃO 17:17</cite>
+                    </blockquote>
+                    <p class="bible-study-text">
+                        Aprofunde seu conhecimento da Palavra de Deus com nossos estudos bíblicos personalizados. Oferecemos <strong>materiais de qualidade, Bíblia Sagrada e apoio de instrutores capacitados totalmente de graça</strong>. Os estudos podem ser realizados na igreja ou no conforto da sua casa, no horário que melhor se adequar à sua rotina.
+                    </p>
+                    <button class="btn btn-bible-study">
+                        <i class="fab fa-whatsapp"></i>
+                        Desejo Estudar a Bíblia
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ministries Section -->
+    <section id="ministerios" class="ministries-section">
+        <div class="container">
+            <!-- Section Title -->
+            <div class="section-header">
+                <h2 class="section-title">Nossos Ministérios</h2>
+                <div class="title-divider"></div>
+            </div>
+            
+            <!-- Ministries Grid -->
+            <div class="ministries-grid">
+                <!-- Ministry 1 -->
+                <div class="ministry-item">
+                    <img src="images/herois-da-fe-logo.png" alt="Heróis da Fé" class="ministry-logo">
+                    <h3 class="ministry-title">Heróis da Fé</h3>
+                    <p class="ministry-description">
+                        Nosso Pequeno Grupo de estudo e comunhão. Um lugar para crescer na fé e construir amizades verdadeiras.
+                    </p>
+                </div>
+                
+                <!-- Ministry 2 -->
+                <div class="ministry-item">
+                    <img src="images/sons-do-ceu-logo.png" alt="Sons do Céu" class="ministry-logo">
+                    <h3 class="ministry-title">Sons do Céu</h3>
+                    <p class="ministry-description">
+                        Ministério de Louvor e Adoração. Conduz a igreja à presença de Deus através da música e do cântico.
+                    </p>
+                </div>
+                
+                <!-- Ministry 3 -->
+                <div class="ministry-item">
+                    <img src="images/impacto-jovem-logo.png" alt="Impacto Jovem Adventista" class="ministry-logo">
+                    <h3 class="ministry-title">Impacto Jovem Adventista</h3>
+                    <p class="ministry-description">
+                        Movimento Jovem focado em discipulado, evangelismo e serviço comunitário, transformando o mundo ao nosso redor.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule-section">
+        <div class="container">
+            <!-- Section Title -->
+            <div class="section-header">
+                <h2 class="section-title">Nossa Programação</h2>
+                <p class="section-subtitle">Participe de nossos cultos e atividades. Todos são bem-vindos!</p>
+            </div>
+            
+            <!-- Schedule Timeline -->
+            <div class="schedule-timeline">
+                <!-- Item 1: Sexta -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                         <img src="images/pg.png" alt="O Selo de Deus" class="timeline-img-icon"></i></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-day">Sexta</h3>
+                        <p class="timeline-time">19:30</p>
+                        <p class="timeline-event">Pequenos Grupos</p>
+                    </div>
+                </div>
+                
+                <!-- Item 2: Sábado -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <img src="images/OselodeDeus.png" alt="O Selo de Deus" class="timeline-img-icon">
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-day">Sábado</h3>
+                        <p class="timeline-time">08:40 / 10:20</p>
+                        <p class="timeline-event">Escola Sabatina / Culto Divino</p>
+                    </div>
+                </div>
+                
+                <!-- Item 3: Domingo -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                      <img src="images/familia.png" alt="O Selo de Deus" class="timeline-img-icon"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-day">Domingo</h3>
+                        <p class="timeline-time">19:30</p>
+                        <p class="timeline-event">Culto da Família</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beliefs Section -->
+    <section class="beliefs-section">
+        <div class="container">
+            <!-- Section Title -->
+            <div class="section-header">
+                <h2 class="section-title">Nisto Cremos</h2>
+                <p class="section-subtitle">
+                    Conheça as 28 Crenças Fundamentais da Igreja Adventista do Sétimo Dia. Clique em cada crença para saber mais sobre o que acreditamos e ensinamos.
+                </p>
+            </div>
+            
+            <!-- Beliefs Accordion -->
+            <div class="beliefs-accordion" id="beliefsAccordion">
+                <!-- Beliefs will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery-section">
+        <div class="container">
+            <!-- Section Title -->
+            <div class="section-header">
+                <h2 class="section-title">Galeria de Momentos</h2>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/galeria-1.jpg" alt="Momento 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/galeria-2.jpg" alt="Momento 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/galeria-3.jpg" alt="Momento 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/galeria-4.jpg" alt="Momento 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/galeria-5.jpg" alt="Momento 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/galeria-6.jpg" alt="Momento 6">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/galeria-7.jpg" alt="Momento 7">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/galeria-8.jpg" alt="Momento 8">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Stream Section -->
+    <section class="livestream-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2 class="section-title">Transmissão ao Vivo</h2>
+                <div class="title-divider"></div>
+            </div>
+            
+            <!-- Two Column Layout -->
+            <div class="livestream-grid">
+                <!-- Left Column: YouTube Video -->
+                <div class="livestream-video">
+                    <div class="video-container">
+                        <iframe 
+                            src="https://www.youtube.com/embed/0H5ODUau_xw" 
+                            title="TV Novo Tempo - AO VIVO 24 HORAS" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+                
+                <!-- Right Column: Content -->
+                <div class="livestream-content">
+                    <div class="livestream-badge">
+                        <i class="fas fa-broadcast-tower"></i>
+                        TRANSMISSÃO 24 HORAS
+                    </div>
+                    <h3 class="livestream-title">TV Novo Tempo</h3>
+                    <div class="livestream-divider"></div>
+                    <p class="livestream-text">
+                        Atualmente, disponibilizamos a <strong>transmissão contínua da TV Novo Tempo</strong>, oferecendo conteúdo espiritual de qualidade para edificação e crescimento na fé.
+                    </p>
+                    <p class="livestream-text">
+                        Estamos organizando a infraestrutura necessária para, em breve, transmitir ao vivo nossos cultos e programações especiais diretamente de nossa igreja.
+                    </p>
+                    <blockquote class="livestream-quote">
+                        <i class="fas fa-quote-left"></i>
+                        Fique conectado conosco e acompanhe conteúdos inspiradores que fortalecem sua jornada espiritual.
+                    </blockquote>
+                    <a href="https://www.youtube.com/watch?v=0H5ODUau_xw" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-youtube"></i>
+                        Acessar Canal TV Novo Tempo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section class="media-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2 class="section-title">Nossa Mídia</h2>
+                <div class="title-divider"></div>
+                <p class="section-subtitle">Conecte-se com conteúdo que transforma vidas</p>
+            </div>
+            
+            <!-- Two Column Layout -->
+            <div class="media-grid">
+                <!-- Left Column: Logo and Content -->
+                <div class="media-left">
+                    <div class="media-logo-container">
+                        <img src="images/logo-novo-tempo.png" alt="TV Novo Tempo" class="media-logo">
+                    </div>
+                    <div class="media-content">
+                        <h3 class="media-heading">Canal da Esperança</h3>
+                        <p class="media-description">
+                            A <strong>TV Novo Tempo</strong> é uma janela de luz em meio ao cotidiano, compartilhando fé, esperança e propósito. Sua programação une estudo, inspiração e valores cristãos, convidando cada pessoa a encontrar conforto, direção e renovação na Palavra.
+                        </p>
+                        <p class="media-tagline">
+                            <i class="fas fa-quote-left"></i>
+                            Um espaço onde o coração descansa, a mente aprende e a vida encontra novos horizontes.
+                            <i class="fas fa-quote-right"></i>
+                        </p>
+                    </div>
+                    <div class="media-buttons">
+                        <a href="https://www.youtube.com/watch?v=0H5ODUau_xw" target="_blank" class="btn btn-primary btn-media">
+                            <i class="fas fa-play-circle"></i>
+                            Assistir Agora
+                        </a>
+                        <a href="https://novotempo.com" target="_blank" class="btn btn-outline btn-media">
+                            <i class="fas fa-external-link-alt"></i>
+                            Saiba Mais
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Right Column: TV Channels -->
+                <div class="media-right">
+                    <div class="channels-header">
+                        <i class="fas fa-satellite-dish channels-icon"></i>
+                        <h3 class="channels-title">Canais de TV por Assinatura</h3>
+                    </div>
+                    <div class="channels-list">
+                        <div class="channel-card">
+                            <div class="channel-info">
+                                <div class="channel-icon net-claro">
+                                    <i class="fas fa-tv"></i>
+                                </div>
+                                <div class="channel-details">
+                                    <div class="channel-name">Net/Claro</div>
+                                    <div class="channel-label">TV a Cabo</div>
+                                </div>
+                            </div>
+                            <div class="channel-numbers">
+                                <span class="channel-number">184</span>
+                                <span class="channel-separator">•</span>
+                                <span class="channel-number">684</span>
+                            </div>
+                        </div>
+                        <div class="channel-card">
+                            <div class="channel-info">
+                                <div class="channel-icon sky">
+                                    <i class="fas fa-satellite"></i>
+                                </div>
+                                <div class="channel-details">
+                                    <div class="channel-name">Sky</div>
+                                    <div class="channel-label">TV via Satélite</div>
+                                </div>
+                            </div>
+                            <div class="channel-numbers">
+                                <span class="channel-number">31</span>
+                                <span class="channel-separator">•</span>
+                                <span class="channel-number">431</span>
+                            </div>
+                        </div>
+                        <div class="channel-card">
+                            <div class="channel-info">
+                                <div class="channel-icon oi">
+                                    <i class="fas fa-broadcast-tower"></i>
+                                </div>
+                                <div class="channel-details">
+                                    <div class="channel-name">Oi</div>
+                                    <div class="channel-label">TV Digital</div>
+                                </div>
+                            </div>
+                            <div class="channel-numbers">
+                                <span class="channel-number">01</span>
+                            </div>
+                        </div>
+                         <div class="channel-card">
+                            <div class="channel-info">
+                                <div class="channel-icon oi">
+                                    <i class="fas fa-broadcast-tower"></i>
+                                </div>
+                                <div class="channel-details">
+                                    <div class="channel-name">VIVO</div>
+                                    <div class="channel-label">TV Digital</div>
+                                </div>
+                            </div>
+                            <div class="channel-numbers">
+                                <span class="channel-number">01</span>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="channels-footer">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Disponível 24 horas por dia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <!-- Section Title -->
+            <div class="section-header">
+                <h2 class="section-title">Nos Visite</h2>
+                <p class="section-subtitle">Venha nos conhecer pessoalmente e fazer parte da nossa família</p>
+            </div>
+            
+            <!-- Contact Layout -->
+            <div class="contact-layout">
+                <!-- Left Column: Google Maps -->
+                <div class="contact-map-container">
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3779.8!2d-49.382409556640596!3d-18.409630299999993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f18!3m3!1m2!1s0x94a10dfcd6abc463%3A0x43c265ed4f9bbdbc!2sIgreja%20Adventista%20Do%20S%C3%A9timo%20Dia!5e0!3m2!1spt-BR!2sbr!4v1764555758927!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="map-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="map-address-text">
+                            <strong>Rua Sumaré, 628</strong>
+                            <span>Setor Planalto, Itumbiara - GO</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column: Contact Information -->
+                <div class="contact-info-container">
+                    <div class="contact-info-header">
+                        <i class="fas fa-info-circle"></i>
+                        <h3>Informações de Contato</h3>
+                    </div>
+                    
+                    <div class="contact-info-list">
+                        <!-- Phone -->
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon phone">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h4 class="contact-info-title">Telefone</h4>
+                                <a href="tel:+5564981786522" class="contact-info-link">(64) 98178-6522</a>
+                                <p class="contact-info-description">Ligue ou envie mensagem</p>
+                            </div>
+                        </div>
+                        
+                        <!-- WhatsApp -->
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h4 class="contact-info-title">WhatsApp</h4>
+                                <a href="https://wa.me/5564981786522" target="_blank" class="contact-info-link">(64) 98178-6522</a>
+                                <p class="contact-info-description">Converse conosco</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon email">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h4 class="contact-info-title">E-mail</h4>
+                                <a href="mailto:adventistaplanaltoigreja@gmail.com" class="contact-info-link">adventistaplanaltoigreja@gmail.com</a>
+                                <p class="contact-info-description">Envie sua mensagem</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <div class="contact-actions">
+                        <a href="https://www.google.com/maps/dir//Rua+Sumar%C3%A9,+628,+Setor+Planalto,+Itumbiara+-+GO" target="_blank" class="btn btn-primary btn-contact">
+                            <i class="fas fa-directions"></i>
+                            Como Chegar
+                        </a>
+                        <a href="https://wa.me/5564981786522?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20igreja." target="_blank" class="btn btn-outline btn-contact">
+                            <i class="fab fa-whatsapp"></i>
+                            Fale Conosco
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Decorative elements -->
+        <div class="footer-decoration footer-decoration-left"></div>
+        <div class="footer-decoration footer-decoration-right"></div>
+        
+        <div class="footer-content">
+            <!-- Top Section -->
+            <div class="footer-top">
+                <div class="container">
+                    <div class="footer-grid">
+                        <!-- Logo and Social -->
+                        <div class="footer-logo-section">
+                            <img src="images/logo-iasd-planalto-novo.png" alt="Logo IASD Planalto" class="footer-logo">
+                            <div class="social-icons">
+                                <a href="https://www.instagram.com/iasdiubplanalto/" target="_blank" rel="noopener noreferrer" class="social-icon instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://wa.me/5564981786522" target="_blank" rel="noopener noreferrer" class="social-icon whatsapp">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon youtube">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon facebook">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Navigation Links -->
+                        <div class="footer-links">
+                            <h4 class="footer-title">Navegação</h4>
+                            <ul>
+                                <li><a href="#hero"><i class="fas fa-chevron-right"></i> Home</a></li>
+                                <li><a href="#sobre"><i class="fas fa-chevron-right"></i> Sobre Nós</a></li>
+                                <li><a href="#ministerios"><i class="fas fa-chevron-right"></i> Ministérios</a></li>
+                                <li><a href="#galeria"><i class="fas fa-chevron-right"></i> Galeria</a></li>
+                                <li><a href="#contato"><i class="fas fa-chevron-right"></i> Contato</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Ministries Links -->
+                        <div class="footer-links">
+                            <h4 class="footer-title">Ministérios</h4>
+                            <ul>
+                                <li><a href="#ministerios"><i class="fas fa-star"></i> Heróis da Fé</a></li>
+                                <li><a href="#ministerios"><i class="fas fa-music"></i> Sons do Céu</a></li>
+                                <li><a href="#ministerios"><i class="fas fa-bolt"></i> Impacto Jovem</a></li>
+                                <li><a href="#contato"><i class="fas fa-hands-praying"></i> Cultos</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Contact Info -->
+                        <div class="footer-contact">
+                            <h4 class="footer-title">Contato</h4>
+                            <div class="footer-contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <p class="contact-label">Endereço</p>
+                                    <p>Rua Sumaré, 628<br>Setor Planalto<br>Itumbiara - GO</p>
+                                </div>
+                            </div>
+                            <div class="footer-contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <p class="contact-label">Telefone</p>
+                                    <p>(64) 98178-6522</p>
+                                </div>
+                            </div>
+                            <div class="footer-contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <p class="contact-label">Email</p>
+                                    <p>adventistaplanaltoigreja@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service Times Section -->
+            <div class="footer-schedule">
+                <div class="container">
+                    <div class="schedule-items">
+                        <div class="schedule-item">
+                            <div class="schedule-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div>
+                                <p class="schedule-label">Sexta-feira</p>
+                                <p class="schedule-time">19h30 - Pequenos Grupos</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="schedule-icon">
+                                <i class="fas fa-calendar"></i>
+                            </div>
+                            <div>
+                                <p class="schedule-label">Sábado</p>
+                                <p class="schedule-time">08h40 - Escola Sabatina</p>
+                                <p class="schedule-time">10h20 - Culto Divino</p>
+                            </div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="schedule-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div>
+                                <p class="schedule-label">Domingo</p>
+                                <p class="schedule-time">19h30 - Culto da Família</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bottom Section -->
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="footer-bottom-content">
+                        <p class="copyright">
+                            © <span id="currentYear"></span> Igreja Adventista do Sétimo Dia - Setor Planalto. Todos os direitos reservados.
+                        </p>
+                        <div class="footer-bottom-links">
+                            <a href="#">Política de Privacidade</a>
+                            <span class="divider"></span>
+                            <a href="#">Termos de Uso</a>
+                            <span class="divider"></span>
+                            <a href="#">Sitemap</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
